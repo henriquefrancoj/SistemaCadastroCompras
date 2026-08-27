@@ -32,8 +32,8 @@ Após o envio do formulário utilizando o método POST, o PHP processa a forma d
 
 ```text
 /
-├── cadastro.html
-├── processaCompra.php
+├── index.html
+├── pgmtProcessa.php
 └── style.css
 ```
 ## Desenvolvido para

@@ -77,7 +77,7 @@ body {
   color: #4a2f20;
   font-weight: bold;
 }
-.campo input, .campo select {
+.dados input, .dados select {
   width:100%;
   padding: 12px 14px;
   font-size:16px;
@@ -90,12 +90,12 @@ body {
 }
 
 /* efeitos do campo */
-.campo input:focus, .campo select:focus{
+.dados input:focus, .dados select:focus{
   border-color: #789262;
   box-shadow: 0 0 0 3px rgba(120, 146, 98, 0.2);
 }
 /* cor do placeholder */
-.campo input::placeholder {
+.dados input::placeholder {
   color: #9a9188;
 }
 
